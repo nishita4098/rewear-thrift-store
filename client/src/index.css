@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  /* Accent - used EVERYWHERE: logo, search button, prices, links, CTA buttons */
+  --color-clay: #8c3a2b;
+  --color-clay-dark: #6f2c20;
+
+  /* Kept as an alias so nothing breaks if "rust" is referenced anywhere */
+  --color-rust: #8c3a2b;
+  --color-rust-dark: #6f2c20;
+
+  /* Primary green - Add to Cart, Approve, eco accents */
+  --color-moss: #4f6f52;
+  --color-moss-dark: #3f5a42;
+
+  /* Secondary - page background */
+  --color-cream: #f5efe6;
+
+  /* Text */
+  --color-ink: #2c2c2c;
+
+  --font-display: "Fraunces", serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+}
